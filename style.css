@@ -1,0 +1,239 @@
+/* Configurações Globais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0b0b0b; /* Preto profundo */
+    color: #e0e0e0; /* Texto claro para contraste */
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #121212; /* Preto acinzentado */
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #27ae60; /* Linha verde sutil */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #27ae60; /* Verde Sustentável */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #27ae60;
+}
+
+/* Seção Hero (Início) */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.9)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #cccccc;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #27ae60;
+    color: #ffffff;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #219653;
+    transform: translateY(-2px);
+}
+
+/* Seção Sobre / Equilíbrio */
+.sobre {
+    padding: 100px 0;
+    background-color: #121212;
+    text-align: center;
+}
+
+.sobre h2, .cultivos h2 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.sobre .subtitle {
+    color: #27ae60;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.grid-beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card-beneficio {
+    background-color: #1a1a1a;
+    padding: 40px 30px;
+    border-radius: 8px;
+    border: 1px solid #262626;
+    transition: border-color 0.3s;
+}
+
+.card-beneficio:hover {
+    border-color: #27ae60;
+}
+
+.card-beneficio h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* Seção de Cultivos (Trigo e Soja) */
+.cultivos {
+    padding: 100px 0;
+    background-color: #0b0b0b;
+}
+
+.cultivos h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.grid-cultivos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 40px;
+}
+
+@media (max-width: 768px) {
+    .grid-cultivos {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card-cultivo {
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Imagens conceituais via Unsplash para Soja e Trigo */
+.soja {
+    background: linear-gradient(to top, rgba(11, 11, 11, 0.95) 40%, rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1559825481-12a05cc00344?auto=format&fit=crop&w=800&q=80');
+}
+
+.trigo {
+    background: linear-gradient(to top, rgba(11, 11, 11, 0.95) 40%, rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80');
+}
+
+.cultivo-info {
+    padding: 30px;
+    width: 100%;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #d4a373; /* Tom dourado para os grãos */
+    color: #000000;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.soja .tag {
+    background-color: #27ae60; /* Verde para a soja */
+    color: #ffffff;
+}
+
+.cultivo-info h3 {
+    color: #ffffff;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.cultivo-info p {
+    color: #b3b3b3;
+    font-size: 15px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #050505;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #1a1a1a;
+    color: #666666;
+    font-size: 14px;
+}
+
+footer strong {
+    color: #27ae60;
+}
